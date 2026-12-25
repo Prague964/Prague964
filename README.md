@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hi, I'm Prague964 📚
 
-<!--
-**Prague964/Prague964** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Data scientist. I break things, then fix them.
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- `Go & PostgreSQL`
+- `Python & FastAPI`
+- `Python & Flask`
+- `HTML & CSS`
+- `C++`
+- 🔨 Building a game prototype
+- 🧪 Exploring CLI design
+- 🌱 Learning Hebrew and Japanese
+- ⚡ Enjoys skiing and chess
+- 💬 Ask me about Python
